@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDLC Release"
+  short_description: "Automate gated SDLC release flow"
+  default_prompt: "Use $sdlc-release to run a gated release workflow across Bitbucket, Jenkins, QA evidence, and JIRA."
